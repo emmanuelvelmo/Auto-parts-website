@@ -1,1 +1,8 @@
-# Auto-parts-website
+# Auto parts website
+-
+
+<p align="left">
+  <strong>-</strong>
+  <br/>
+  <img src=""/>
+</p>
